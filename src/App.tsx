@@ -21,6 +21,8 @@ const BookPage = lazy(() => import('./pages/BookPage'));
 const ApplyPage = lazy(() => import('./pages/ApplyPage'));
 const TaxTipsPage = lazy(() => import('./pages/TaxTipsPage'));
 const TaxTipPostPage = lazy(() => import('./pages/TaxTipPostPage'));
+const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
+const TermsPage = lazy(() => import('./pages/TermsPage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
 const AdminDashboard = lazy(() => import('./admin/AdminDashboard'));
@@ -72,6 +74,8 @@ export default function App() {
             <Route path="/apply/:plan" element={<Suspense fallback={<PageFallback />}><ApplyPage /></Suspense>} />
             <Route path="/tax-tips" element={<Suspense fallback={<PageFallback />}><TaxTipsPage /></Suspense>} />
             <Route path="/tax-tips/:slug" element={<Suspense fallback={<PageFallback />}><TaxTipPostPage /></Suspense>} />
+            <Route path="/privacy" element={<Suspense fallback={<PageFallback />}><PrivacyPage /></Suspense>} />
+            <Route path="/terms" element={<Suspense fallback={<PageFallback />}><TermsPage /></Suspense>} />
             <Route path="*" element={<Suspense fallback={<PageFallback />}><NotFoundPage /></Suspense>} />
           </Route>
 
