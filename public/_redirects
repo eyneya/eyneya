@@ -1,1 +1,6 @@
+# Static files published from public/ (robots.txt, sitemap.xml, og-image.png,
+# favicon.svg, images/, and built assets) are served as themselves.
+# Netlify does not let an unforced rewrite shadow a file that exists.
+# Keep this SPA fallback last, and do not add "!" (force). A forced splat
+# would send robots.txt, sitemap.xml, and og-image.png to index.html.
 /*    /index.html   200

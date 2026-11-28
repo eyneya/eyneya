@@ -4,3 +4,8 @@
 
 [build.environment]
   NODE_VERSION = "18"
+
+# The SPA fallback is public/_redirects (`/*  /index.html  200`), processed
+# before any rules in this file. It is unforced and last, so existing files
+# such as /robots.txt, /sitemap.xml, and /og-image.png are served directly.
+# Do not add a forced (`!` / force = true) catch-all here or in _redirects.

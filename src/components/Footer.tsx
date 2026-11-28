@@ -101,7 +101,7 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} {BUSINESS.name}. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <Link to="/privacy" className="hover:text-gray-300 transition-colors">Privacy Policy</Link>
-            <Link to="/terms" className="hover:text-gray-300 transition-colors">Terms of Service</Link>
+            <Link to="/terms" className="hover:text-gray-300 transition-colors">Terms of Use</Link>
           </div>
         </div>
       </div>
